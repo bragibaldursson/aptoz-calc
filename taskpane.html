@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aptoz Calc</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="vendor/math.js"></script>
+  <script src="engine.js"></script>
+  <script src="templates.js"></script>
+  <link rel="stylesheet" href="taskpane.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Aptoz Calc</div>
+    <div id="status" class="status">Loading…</div>
+  </header>
+
+  <section class="row">
+    <button id="btnRecalc" class="primary">Recalculate</button>
+    <label class="switch"><input type="checkbox" id="chkAuto" /> Auto</label>
+  </section>
+
+  <details open>
+    <summary>Insert formula template</summary>
+    <div class="row">
+      <select id="selTemplate"></select>
+      <button id="btnInsert">Insert</button>
+    </div>
+  </details>
+
+  <details open>
+    <summary>Issues <span id="issueCount" class="badge">0</span></summary>
+    <ul id="issues" class="list"><li class="muted">No issues.</li></ul>
+  </details>
+
+  <details open>
+    <summary>Variables <span id="varCount" class="badge">0</span></summary>
+    <table id="vars"><tbody></tbody></table>
+  </details>
+
+  <details>
+    <summary>Settings (saved in this document)</summary>
+    <div class="grid">
+      <label for="numSig">Significant figures</label>
+      <input type="number" id="numSig" min="2" max="10" value="4" />
+      <label for="chkSteps">Show substitution step</label>
+      <input type="checkbox" id="chkSteps" checked />
+      <label for="chkComma">Decimal comma (3,5)</label>
+      <input type="checkbox" id="chkComma" />
+      <label for="colResult">Result colour</label>
+      <input type="color" id="colResult" value="#1F4E9E" />
+    </div>
+    <button id="btnUnlink" class="danger">Unlink all results (freeze as plain text)</button>
+  </details>
+
+  <details>
+    <summary>How to write calculations</summary>
+    <div class="help">
+      <p>Write each calculation on its own line in the document, then click <b>Recalculate</b> (or turn on <b>Auto</b>).</p>
+      <table>
+        <tr><td><code>L = 6 m</code></td><td>define a variable</td></tr>
+        <tr><td><code>Span: L = 6 m</code></td><td>a label before “: ” is ignored</td></tr>
+        <tr><td><code>M = w·L²/8 = ?</code></td><td>calculate and show the result</td></tr>
+        <tr><td><code>δ = … = ? mm</code></td><td>show the result in the unit you choose</td></tr>
+        <tr><td><code>σ ≤ F_tu ?</code></td><td>check → ✓ OK / ✗ NOT OK</td></tr>
+        <tr><td><code>2 ft + 3 in = ? mm</code></td><td>convert units</td></tr>
+      </table>
+      <p>Results appear in a blue field. Edit any input and recalculate; every result below it updates. To change a result's unit, delete the blue result and type <code>= ? unit</code> again. Calculations run from top to bottom, so a later definition replaces an earlier one.</p>
+      <p>You can type: <code>· × * / ^ ² ³ ⁴ √ π ° ≤ ≥ ×10⁶</code>, subscripts written as <code>M_max</code>, and Greek letters.<br/>
+      Functions: <code>sin cos tan asin acos atan sqrt abs min max log log10 exp round</code> (angles in <code>deg</code> or <code>rad</code>). Use <code>;</code> between function arguments.<br/>
+      Units: SI with prefixes (<code>N kN mm m MPa GPa kg s</code>) and US (<code>lbf kip in ft psi ksi lb</code>), plus <code>kgf tonf deg rad %</code>.</p>
+      <p>Avoid naming a variable after a unit (<code>m</code>, <code>N</code>, <code>s</code> …). Results are plain text with formatting, so someone without the add-in can still read the document.</p>
+    </div>
+  </details>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>

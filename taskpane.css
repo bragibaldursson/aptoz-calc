@@ -1,0 +1,35 @@
+:root { --accent: #1F4E9E; --border: #d6d6d6; --muted: #6b6b6b; --err: #b00020; --warn: #9a6700; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 13px; margin: 0; padding: 10px 12px 24px; color: #222; }
+header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+.brand { font-weight: 600; font-size: 16px; color: var(--accent); }
+.status { font-size: 11px; color: var(--muted); }
+.row { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
+button { font: inherit; padding: 6px 12px; border: 1px solid var(--border); background: #fff; border-radius: 4px; cursor: pointer; }
+button:hover { background: #f3f3f3; }
+button.primary { background: var(--accent); color: #fff; border-color: var(--accent); flex: 1; font-weight: 600; }
+button.primary:hover { filter: brightness(1.1); }
+button.danger { margin-top: 10px; color: var(--err); width: 100%; }
+select { flex: 1; font: inherit; padding: 5px; border: 1px solid var(--border); border-radius: 4px; min-width: 0; }
+.switch { display: flex; gap: 4px; align-items: center; white-space: nowrap; }
+details { border-top: 1px solid var(--border); padding: 8px 0; }
+summary { cursor: pointer; font-weight: 600; }
+.badge { display: inline-block; min-width: 18px; padding: 0 5px; border-radius: 9px; background: #eee; font-size: 11px; text-align: center; font-weight: 400; }
+.badge.bad { background: var(--err); color: #fff; }
+.list { list-style: none; padding: 0; margin: 6px 0 0; }
+.list li { padding: 5px 6px; border-radius: 4px; cursor: pointer; margin-bottom: 3px; }
+.list li.err { background: #fdecee; color: var(--err); }
+.list li.warn { background: #fff6e0; color: var(--warn); }
+.list li .src { display: block; color: #444; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.muted { color: var(--muted); cursor: default !important; }
+table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+#vars td { padding: 3px 4px; border-bottom: 1px solid #eee; vertical-align: top; }
+#vars td:first-child { font-family: "Cambria Math", Cambria, serif; font-style: italic; white-space: nowrap; }
+#vars td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+#vars tr { cursor: pointer; }
+#vars tr:hover { background: #f5f8fd; }
+.grid { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; margin-top: 8px; }
+.grid input[type=number] { width: 60px; }
+.help { font-size: 12px; line-height: 1.45; }
+.help td { padding: 2px 4px; vertical-align: top; }
+code { background: #f2f2f2; padding: 0 3px; border-radius: 3px; font-size: 11.5px; }
