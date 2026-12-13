@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Replace YOUR-HOST everywhere with the host name that serves this folder over HTTPS
+  Replace bragibaldursson.github.io everywhere with the host name that serves this folder over HTTPS
   (for example aptoz.github.io). If the folder is not served at /aptoz-calc/, change that path too.
 -->
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
@@ -14,11 +14,11 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Aptoz Calc" />
   <Description DefaultValue="Engineering calculations with units, variables and beam formulas, directly in Word." />
-  <IconUrl DefaultValue="https://YOUR-HOST/aptoz-calc/assets/icon-32.png" />
-  <HighResolutionIconUrl DefaultValue="https://YOUR-HOST/aptoz-calc/assets/icon-64.png" />
-  <SupportUrl DefaultValue="https://YOUR-HOST/aptoz-calc/taskpane.html" />
+  <IconUrl DefaultValue="https://bragibaldursson.github.io/aptoz-calc/assets/icon-32.png" />
+  <HighResolutionIconUrl DefaultValue="https://bragibaldursson.github.io/aptoz-calc/assets/icon-64.png" />
+  <SupportUrl DefaultValue="https://bragibaldursson.github.io/aptoz-calc/taskpane.html" />
   <AppDomains>
-    <AppDomain>https://YOUR-HOST</AppDomain>
+    <AppDomain>https://bragibaldursson.github.io</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Document" />
@@ -29,7 +29,7 @@
     </Sets>
   </Requirements>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://YOUR-HOST/aptoz-calc/taskpane.html" />
+    <SourceLocation DefaultValue="https://bragibaldursson.github.io/aptoz-calc/taskpane.html" />
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 
@@ -75,12 +75,12 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://YOUR-HOST/aptoz-calc/assets/icon-16.png" />
-        <bt:Image id="Icon.32" DefaultValue="https://YOUR-HOST/aptoz-calc/assets/icon-32.png" />
-        <bt:Image id="Icon.80" DefaultValue="https://YOUR-HOST/aptoz-calc/assets/icon-80.png" />
+        <bt:Image id="Icon.16" DefaultValue="https://bragibaldursson.github.io/aptoz-calc/assets/icon-16.png" />
+        <bt:Image id="Icon.32" DefaultValue="https://bragibaldursson.github.io/aptoz-calc/assets/icon-32.png" />
+        <bt:Image id="Icon.80" DefaultValue="https://bragibaldursson.github.io/aptoz-calc/assets/icon-80.png" />
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://YOUR-HOST/aptoz-calc/taskpane.html" />
+        <bt:Url id="Taskpane.Url" DefaultValue="https://bragibaldursson.github.io/aptoz-calc/taskpane.html" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="Aptoz Calc is ready" />
